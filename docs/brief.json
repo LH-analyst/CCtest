@@ -1,21 +1,21 @@
 {
-  "date": "2026-11-29",
-  "weekday": "周日",
-  "generated_at": "2026-11-29T15:55+00:00",
+  "date": "2026-11-30",
+  "weekday": "周一",
+  "generated_at": "2026-11-30T19:48+00:00",
   "weather": {
     "source": "Open-Meteo",
-    "sunrise": "07:40",
+    "sunrise": "07:41",
     "sunset": "15:55",
-    "tmax": 10.6,
-    "tmin": 8.3,
-    "rain_max": 82
+    "tmax": 12.7,
+    "tmin": 7.2,
+    "rain_max": 100
   },
   "shoot": {
-    "score": 93,
-    "sky": "partly",
-    "rain": 0,
-    "cloud": 69,
-    "vis": 13300.0,
+    "score": 77,
+    "sky": "cloudy",
+    "rain": 10,
+    "cloud": 100,
+    "vis": 22040.0,
     "good": true
   },
   "tasks": [],
@@ -214,7 +214,7 @@
       "theme": "单张01-05、系列01-12，待官网核对",
       "status": "preparing",
       "url": "",
-      "days_left": 37
+      "days_left": 36
     }
   ],
   "competition_results": [],
@@ -308,22 +308,23 @@
   "route": {
     "go": true,
     "route": {
-      "id": "southbank",
-      "name": "Southbank & Waterloo Bridge 日落",
-      "travel_min": 35,
-      "transport": "Jubilee → Waterloo/Southwark",
+      "id": "canary-wharf",
+      "name": "Canary Wharf 天际线与码头",
+      "travel_min": 15,
+      "transport": "Jubilee line Canning Town → Canary Wharf",
       "best_for": [
         "clear",
-        "partly"
+        "partly",
+        "cloudy"
       ],
       "spots": [
-        "Waterloo Bridge 中段",
-        "Southbank 长廊",
-        "Gabriel's Wharf"
+        "Westferry Circus",
+        "Cabot Square 倒影",
+        "Crossrail Place 屋顶花园"
       ],
-      "tip": "东向看 City/Shard 的暖光，西向看日落剪影。"
+      "tip": "阴天玻璃幕墙反光柔和，适合建筑与街拍。"
     },
-    "depart": "13:55",
+    "depart": "14:15",
     "arrive": "14:30",
     "spot_ready": "15:45",
     "shoot_start": "16:00",
