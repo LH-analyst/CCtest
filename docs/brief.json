@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-04",
-  "weekday": "周五",
-  "generated_at": "2026-12-04T15:29+00:00",
+  "date": "2026-12-05",
+  "weekday": "周六",
+  "generated_at": "2026-12-05T15:59+00:00",
   "weather": {
     "source": "Open-Meteo",
-    "sunrise": "07:47",
+    "sunrise": "07:48",
     "sunset": "15:52",
-    "tmax": 12.0,
-    "tmin": 10.1,
-    "rain_max": 10
+    "tmax": 9.9,
+    "tmin": 8.4,
+    "rain_max": 0
   },
   "shoot": {
-    "score": 79,
-    "sky": "cloudy",
-    "rain": 8,
-    "cloud": 99,
-    "vis": 10580.0,
+    "score": 69,
+    "sky": "partly",
+    "rain": 0,
+    "cloud": 30,
+    "vis": 5120.0,
     "good": true
   },
   "tasks": [],
@@ -214,7 +214,7 @@
       "theme": "单张01-05、系列01-12，待官网核对",
       "status": "preparing",
       "url": "",
-      "days_left": 32
+      "days_left": 31
     }
   ],
   "competition_results": [],
@@ -308,21 +308,20 @@
   "route": {
     "go": true,
     "route": {
-      "id": "tower-bridge",
-      "name": "Tower Bridge & Shad Thames",
+      "id": "southbank",
+      "name": "Southbank & Waterloo Bridge 日落",
       "travel_min": 35,
-      "transport": "Jubilee → London Bridge，步行；或 DLR → Tower Gateway",
+      "transport": "Jubilee → Waterloo/Southwark",
       "best_for": [
         "clear",
-        "partly",
-        "cloudy"
+        "partly"
       ],
       "spots": [
-        "Tower Bridge 北岸",
-        "Shad Thames 街巷",
-        "St Katharine Docks"
+        "Waterloo Bridge 中段",
+        "Southbank 长廊",
+        "Gabriel's Wharf"
       ],
-      "tip": "天空有云时戏剧性最好，河岸暖光扫过桥身。"
+      "tip": "东向看 City/Shard 的暖光，西向看日落剪影。"
     },
     "depart": "13:55",
     "arrive": "14:30",
