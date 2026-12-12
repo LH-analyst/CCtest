@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-11",
-  "weekday": "周五",
-  "generated_at": "2026-12-11T23:59+00:00",
+  "date": "2026-12-12",
+  "weekday": "周六",
+  "generated_at": "2026-12-12T22:49+00:00",
   "weather": {
     "source": "Open-Meteo",
-    "sunrise": "07:55",
+    "sunrise": "07:56",
     "sunset": "15:50",
-    "tmax": 10.3,
-    "tmin": 3.2,
-    "rain_max": 84
+    "tmax": 10.5,
+    "tmin": 0.3,
+    "rain_max": 67
   },
   "shoot": {
-    "score": 90,
-    "sky": "clear",
-    "rain": 0,
-    "cloud": 0,
-    "vis": 26540.0,
+    "score": 66,
+    "sky": "cloudy",
+    "rain": 2,
+    "cloud": 100,
+    "vis": 6240.0,
     "good": true
   },
   "tasks": [],
@@ -214,7 +214,7 @@
       "theme": "单张01-05、系列01-12，待官网核对",
       "status": "preparing",
       "url": "",
-      "days_left": 25
+      "days_left": 24
     }
   ],
   "competition_results": [],
