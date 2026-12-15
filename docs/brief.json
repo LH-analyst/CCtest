@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-13",
-  "weekday": "周日",
-  "generated_at": "2026-12-13T22:24+00:00",
+  "date": "2026-12-15",
+  "weekday": "周二",
+  "generated_at": "2026-12-15T07:24+00:00",
   "weather": {
     "source": "Open-Meteo",
-    "sunrise": "07:57",
-    "sunset": "15:50",
-    "tmax": 10.9,
-    "tmin": 8.0,
-    "rain_max": 100
+    "sunrise": "07:58",
+    "sunset": "15:51",
+    "tmax": 14.4,
+    "tmin": 11.6,
+    "rain_max": 20
   },
   "shoot": {
-    "score": 85,
+    "score": 76,
     "sky": "cloudy",
-    "rain": 0,
-    "cloud": 100,
-    "vis": 12400.0,
+    "rain": 15,
+    "cloud": 90,
+    "vis": 16740.0,
     "good": true
   },
   "tasks": [],
@@ -214,7 +214,7 @@
       "theme": "单张01-05、系列01-12，待官网核对",
       "status": "preparing",
       "url": "",
-      "days_left": 23
+      "days_left": 21
     }
   ],
   "competition_results": [],
@@ -308,28 +308,28 @@
   "route": {
     "go": true,
     "route": {
-      "id": "tower-bridge",
-      "name": "Tower Bridge & Shad Thames",
-      "travel_min": 35,
-      "transport": "Jubilee → London Bridge，步行；或 DLR → Tower Gateway",
+      "id": "canary-wharf",
+      "name": "Canary Wharf 天际线与码头",
+      "travel_min": 15,
+      "transport": "Jubilee line Canning Town → Canary Wharf",
       "best_for": [
         "clear",
         "partly",
         "cloudy"
       ],
       "spots": [
-        "Tower Bridge 北岸",
-        "Shad Thames 街巷",
-        "St Katharine Docks"
+        "Westferry Circus",
+        "Cabot Square 倒影",
+        "Crossrail Place 屋顶花园"
       ],
-      "tip": "天空有云时戏剧性最好，河岸暖光扫过桥身。"
+      "tip": "阴天玻璃幕墙反光柔和，适合建筑与街拍。"
     },
-    "depart": "13:55",
+    "depart": "14:15",
     "arrive": "14:30",
     "spot_ready": "15:45",
     "shoot_start": "16:00",
     "shoot_end": "18:00",
-    "sunset": "15:50",
+    "sunset": "15:51",
     "buffer_min": 90
   }
 }
