@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-20",
-  "weekday": "周日",
-  "generated_at": "2026-12-20T12:56+00:00",
+  "date": "2026-12-21",
+  "weekday": "周一",
+  "generated_at": "2026-12-21T16:26+00:00",
   "weather": {
     "source": "Open-Meteo",
-    "sunrise": "08:02",
+    "sunrise": "08:03",
     "sunset": "15:52",
-    "tmax": 8.8,
-    "tmin": 7.1,
-    "rain_max": 86
+    "tmax": 9.1,
+    "tmin": 7.0,
+    "rain_max": 100
   },
   "shoot": {
-    "score": 32,
-    "sky": "cloudy",
-    "rain": 43,
-    "cloud": 99,
-    "vis": 6120.0,
+    "score": 5,
+    "sky": "rain",
+    "rain": 100,
+    "cloud": 100,
+    "vis": 10180.0,
     "good": false
   },
   "tasks": [],
@@ -214,7 +214,7 @@
       "theme": "单张01-05、系列01-12，待官网核对",
       "status": "preparing",
       "url": "",
-      "days_left": 16
+      "days_left": 15
     }
   ],
   "competition_results": [],
@@ -307,7 +307,7 @@
   "events_soon": [],
   "route": {
     "go": false,
-    "reason": "光线/能见度评分偏低（评分 32），建议改为室内或看展。",
+    "reason": "下雨概率高（评分 5），建议改为室内或看展。",
     "indoor": {
       "id": "indoor",
       "name": "室内备选：Tate Modern / Barbican / Saatchi",
