@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-21",
-  "weekday": "周一",
-  "generated_at": "2026-12-21T16:26+00:00",
+  "date": "2026-12-22",
+  "weekday": "周二",
+  "generated_at": "2026-12-22T14:41+00:00",
   "weather": {
     "source": "Open-Meteo",
     "sunrise": "08:03",
-    "sunset": "15:52",
-    "tmax": 9.1,
-    "tmin": 7.0,
-    "rain_max": 100
+    "sunset": "15:53",
+    "tmax": 8.0,
+    "tmin": 5.0,
+    "rain_max": 27
   },
   "shoot": {
-    "score": 5,
-    "sky": "rain",
-    "rain": 100,
-    "cloud": 100,
-    "vis": 10180.0,
-    "good": false
+    "score": 90,
+    "sky": "clear",
+    "rain": 0,
+    "cloud": 0,
+    "vis": 9420.0,
+    "good": true
   },
   "tasks": [],
   "gtv": {
@@ -214,7 +214,7 @@
       "theme": "单张01-05、系列01-12，待官网核对",
       "status": "preparing",
       "url": "",
-      "days_left": 15
+      "days_left": 14
     }
   ],
   "competition_results": [],
@@ -306,22 +306,29 @@
   "events_today": [],
   "events_soon": [],
   "route": {
-    "go": false,
-    "reason": "下雨概率高（评分 5），建议改为室内或看展。",
-    "indoor": {
-      "id": "indoor",
-      "name": "室内备选：Tate Modern / Barbican / Saatchi",
+    "go": true,
+    "route": {
+      "id": "greenwich",
+      "name": "Greenwich 天文台山与河景",
       "travel_min": 35,
-      "transport": "Jubilee / Elizabeth line",
+      "transport": "Jubilee → North Greenwich 转 Cable Car，或 DLR → Cutty Sark",
       "best_for": [
-        "rain"
+        "clear",
+        "partly"
       ],
       "spots": [
-        "Tate Modern Turbine Hall",
-        "Barbican Conservatory",
-        "Design Museum"
+        "Greenwich Park 天文台山顶",
+        "Cutty Sark 河岸",
+        "Old Royal Naval College"
       ],
-      "tip": "雨天转看展/室内建筑摄影，同时找参赛灵感。"
-    }
+      "tip": "山顶俯拍 Canary Wharf 日落，需提前占位。"
+    },
+    "depart": "13:55",
+    "arrive": "14:30",
+    "spot_ready": "15:45",
+    "shoot_start": "16:00",
+    "shoot_end": "18:00",
+    "sunset": "15:53",
+    "buffer_min": 90
   }
 }
