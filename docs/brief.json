@@ -1,22 +1,22 @@
 {
-  "date": "2026-12-26",
-  "weekday": "周六",
-  "generated_at": "2026-12-26T13:52+00:00",
+  "date": "2026-12-27",
+  "weekday": "周日",
+  "generated_at": "2026-12-27T14:05+00:00",
   "weather": {
     "source": "Open-Meteo",
     "sunrise": "08:05",
-    "sunset": "15:55",
-    "tmax": 12.8,
-    "tmin": 6.9,
-    "rain_max": 100
+    "sunset": "15:56",
+    "tmax": 11.3,
+    "tmin": 5.9,
+    "rain_max": 2
   },
   "shoot": {
-    "score": 23,
-    "sky": "rain",
-    "rain": 77,
+    "score": 85,
+    "sky": "cloudy",
+    "rain": 0,
     "cloud": 100,
-    "vis": 20300.0,
-    "good": false
+    "vis": 11660.0,
+    "good": true
   },
   "tasks": [],
   "gtv": {
@@ -214,7 +214,7 @@
       "theme": "单张01-05、系列01-12，待官网核对",
       "status": "preparing",
       "url": "",
-      "days_left": 10
+      "days_left": 9
     }
   ],
   "competition_results": [],
@@ -306,22 +306,30 @@
   "events_today": [],
   "events_soon": [],
   "route": {
-    "go": false,
-    "reason": "下雨概率高（评分 23），建议改为室内或看展。",
-    "indoor": {
-      "id": "indoor",
-      "name": "室内备选：Tate Modern / Barbican / Saatchi",
-      "travel_min": 35,
-      "transport": "Jubilee / Elizabeth line",
+    "go": true,
+    "route": {
+      "id": "canary-wharf",
+      "name": "Canary Wharf 天际线与码头",
+      "travel_min": 15,
+      "transport": "Jubilee line Canning Town → Canary Wharf",
       "best_for": [
-        "rain"
+        "clear",
+        "partly",
+        "cloudy"
       ],
       "spots": [
-        "Tate Modern Turbine Hall",
-        "Barbican Conservatory",
-        "Design Museum"
+        "Westferry Circus",
+        "Cabot Square 倒影",
+        "Crossrail Place 屋顶花园"
       ],
-      "tip": "雨天转看展/室内建筑摄影，同时找参赛灵感。"
-    }
+      "tip": "阴天玻璃幕墙反光柔和，适合建筑与街拍。"
+    },
+    "depart": "14:15",
+    "arrive": "14:30",
+    "spot_ready": "15:45",
+    "shoot_start": "16:00",
+    "shoot_end": "18:00",
+    "sunset": "15:56",
+    "buffer_min": 90
   }
 }
