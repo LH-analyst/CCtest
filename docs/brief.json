@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-27",
-  "weekday": "周日",
-  "generated_at": "2026-12-27T14:05+00:00",
+  "date": "2026-12-28",
+  "weekday": "周一",
+  "generated_at": "2026-12-28T17:21+00:00",
   "weather": {
     "source": "Open-Meteo",
     "sunrise": "08:05",
-    "sunset": "15:56",
-    "tmax": 11.3,
-    "tmin": 5.9,
-    "rain_max": 2
+    "sunset": "15:57",
+    "tmax": 11.9,
+    "tmin": 7.2,
+    "rain_max": 0
   },
   "shoot": {
-    "score": 85,
-    "sky": "cloudy",
+    "score": 98,
+    "sky": "partly",
     "rain": 0,
-    "cloud": 100,
-    "vis": 11660.0,
+    "cloud": 48,
+    "vis": 15200.0,
     "good": true
   },
   "tasks": [],
@@ -214,7 +214,7 @@
       "theme": "单张01-05、系列01-12，待官网核对",
       "status": "preparing",
       "url": "",
-      "days_left": 9
+      "days_left": 8
     }
   ],
   "competition_results": [],
@@ -308,28 +308,27 @@
   "route": {
     "go": true,
     "route": {
-      "id": "canary-wharf",
-      "name": "Canary Wharf 天际线与码头",
-      "travel_min": 15,
-      "transport": "Jubilee line Canning Town → Canary Wharf",
+      "id": "thames-barrier",
+      "name": "Thames Barrier & 河岸工业风",
+      "travel_min": 40,
+      "transport": "DLR/Jubilee 转 Woolwich 方向，或 Charlton 站步行",
       "best_for": [
-        "clear",
-        "partly",
-        "cloudy"
+        "cloudy",
+        "partly"
       ],
       "spots": [
-        "Westferry Circus",
-        "Cabot Square 倒影",
-        "Crossrail Place 屋顶花园"
+        "Thames Barrier Park",
+        "Barrier Gardens 河岸",
+        "Woolwich 渡口"
       ],
-      "tip": "阴天玻璃幕墙反光柔和，适合建筑与街拍。"
+      "tip": "阴天情绪化工业影调，避开人群。"
     },
-    "depart": "14:15",
+    "depart": "13:50",
     "arrive": "14:30",
     "spot_ready": "15:45",
     "shoot_start": "16:00",
     "shoot_end": "18:00",
-    "sunset": "15:56",
+    "sunset": "15:57",
     "buffer_min": 90
   }
 }
