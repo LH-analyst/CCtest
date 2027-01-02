@@ -1,22 +1,22 @@
 {
-  "date": "2027-01-01",
-  "weekday": "周五",
-  "generated_at": "2027-01-01T15:28+00:00",
+  "date": "2027-01-02",
+  "weekday": "周六",
+  "generated_at": "2027-01-02T14:10+00:00",
   "weather": {
     "source": "Open-Meteo",
     "sunrise": "08:05",
-    "sunset": "16:01",
-    "tmax": 4.8,
-    "tmin": 2.7,
-    "rain_max": 100
+    "sunset": "16:02",
+    "tmax": 4.5,
+    "tmin": 1.6,
+    "rain_max": 6
   },
   "shoot": {
-    "score": 20,
-    "sky": "rain",
-    "rain": 81,
-    "cloud": 100,
-    "vis": 13080.0,
-    "good": false
+    "score": 91,
+    "sky": "clear",
+    "rain": 1,
+    "cloud": 6,
+    "vis": 11720.0,
+    "good": true
   },
   "tasks": [],
   "gtv": {
@@ -214,7 +214,7 @@
       "theme": "单张01-05、系列01-12，待官网核对",
       "status": "preparing",
       "url": "",
-      "days_left": 4
+      "days_left": 3
     }
   ],
   "competition_results": [],
@@ -306,22 +306,30 @@
   "events_today": [],
   "events_soon": [],
   "route": {
-    "go": false,
-    "reason": "下雨概率高（评分 20），建议改为室内或看展。",
-    "indoor": {
-      "id": "indoor",
-      "name": "室内备选：Tate Modern / Barbican / Saatchi",
+    "go": true,
+    "route": {
+      "id": "tower-bridge",
+      "name": "Tower Bridge & Shad Thames",
       "travel_min": 35,
-      "transport": "Jubilee / Elizabeth line",
+      "transport": "Jubilee → London Bridge，步行；或 DLR → Tower Gateway",
       "best_for": [
-        "rain"
+        "clear",
+        "partly",
+        "cloudy"
       ],
       "spots": [
-        "Tate Modern Turbine Hall",
-        "Barbican Conservatory",
-        "Design Museum"
+        "Tower Bridge 北岸",
+        "Shad Thames 街巷",
+        "St Katharine Docks"
       ],
-      "tip": "雨天转看展/室内建筑摄影，同时找参赛灵感。"
-    }
+      "tip": "天空有云时戏剧性最好，河岸暖光扫过桥身。"
+    },
+    "depart": "13:55",
+    "arrive": "14:30",
+    "spot_ready": "15:45",
+    "shoot_start": "16:00",
+    "shoot_end": "18:00",
+    "sunset": "16:02",
+    "buffer_min": 90
   }
 }
